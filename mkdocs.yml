@@ -1,0 +1,23 @@
+docs_dir: .
+site_name: Personal Career Knowledge Base
+site_description: Private master record of professional experience, skills and achievements
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+nav:
+  - Overview: index.md
+  - Career:
+      - Employment history: career/employment-history.md
+  - Profile:
+      - Professional summary: profile/professional-summary.md
+      - Personal information: profile/personal-information.md
+  - Skills:
+      - Skills inventory: skills/skills-inventory.md
+  - Templates:
+      - Achievement record: templates/achievement-record.md
+      - Project record: templates/project-record.md
+      - Training record: templates/training-record.md
